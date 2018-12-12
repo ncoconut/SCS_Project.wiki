@@ -31,5 +31,5 @@ If enabled incoming packets will be forwarded according to the routing table, ot
 
 `sudo bash -c 'echo 1 > /proc/sys/net/ipv4/ip_forward'`
 
-[![](http://img.youtube.com/vi/FGo85xs82-A&feature=youtu.be/0.jpg)](https://www.youtube.com/watch?v=FGo85xs82-A&feature=youtu.be)
+
 
