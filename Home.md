@@ -36,6 +36,7 @@ Before launching the attack, the victim is communicating with the gateway as usu
 ![Initial status](https://github.com/ncoconut/SCS_Project/blob/master/initial.PNG)
 The first part of the attack consist of ARP poisoning, in which the attacker will send ARP "is-at" replies (with nobody asking) to the victim and the gateway, to modify the information in the ARP table, as can be seen in the next image 
 ![ARP poisoning](https://github.com/ncoconut/SCS_Project/blob/master/arp.PNG)
-Once the attacker is in the middle in the connection, it will check all the 
+Note: if you look at the code, you can notice that ARP packets are sent in layer 2, that is where ARP protocol operates. 
+Once the attacker is in the middle in the connection, it will filter the packets from the victim on port 53 and UDP (it correspond to the Domain Name System) 
 
 
