@@ -2,7 +2,7 @@
 It intercepts traffic by performing a man-in-the-middle attack using ARP poisoning and then replies DNS queries with a desired IP. It requires Scapy library for packet crafting.
 
 ## Prerequisites 
-The program needs the following parameters to work: 
+The program needs the following information: 
 * Local machine's IP and MAC address. 
 * Victim's IP and MAC address.
 * Router's IP and MAC address. 
@@ -30,6 +30,10 @@ The option `-sn` tells Nmap not to do a port scan after host discovery, and only
 If enabled incoming packets will be forwarded according to the routing table, otherwise our local machine would block the connection of the victim. This is necessary because we want to intercept any DNS query without affecting the rest of the connection.
 
 `sudo bash -c 'echo 1 > /proc/sys/net/ipv4/ip_forward'`
+
+## Explaining the attack 
+Before launching the attack, the victim is co
+
 
 
 
