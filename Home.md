@@ -34,7 +34,8 @@ If enabled incoming packets will be forwarded according to the routing table, ot
 ## Explaining the attack 
 Before launching the attack, the victim is communicating with the gateway as usual. The following image shows the situation
 ![Initial status](https://github.com/ncoconut/SCS_Project/blob/master/initial.PNG)
-The first part of the attack consist of ARP poisoning, in which the attacker will send ARP "is-at" replies (with nobody asking) to the victim and the gateway, to modify the information in the ARP table
+The first part of the attack consist of ARP poisoning, in which the attacker will send ARP "is-at" replies (with nobody asking) to the victim and the gateway, to modify the information in the ARP table, as can be seen in the next image 
+
 
 
 
