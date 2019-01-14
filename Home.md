@@ -1,3 +1,4 @@
+# The attack 
 ## Introduction
 It intercepts traffic by performing a man-in-the-middle attack using ARP poisoning and then replies DNS queries with a desired IP. It requires Scapy library for packet crafting.
 
@@ -79,5 +80,3 @@ Links to youtube:
 
 * Video that show the defense for the attack (the defense will be explained during the exam, so it is an spoiler):
 [Defense ](https://youtu.be/EnCiSo_PTa4)
-
-
