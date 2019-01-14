@@ -70,4 +70,12 @@ The next two following images show how the good DNS response goes from the Gatew
 
 ![From attacker to victim](https://github.com/ncoconut/SCS_Project/blob/master/images/good_answer_from_attacker_to_victim.PNG)
 
+# Videos showing the attack and defense
+Short video showing the attack (link to youtube): 
+[Attack version 1](https://youtu.be/IPfoan0XQ7k)
+
+Short video showing the attack using the iptable rule: 
+
+Video that show the defense for the attack (the defense will be explained during the exam, so it is an spoiler) 
+
 
