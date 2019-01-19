@@ -19,4 +19,4 @@ The attacker can add the following rule in its iptable, so the packet won't be f
 
 The problem with this, as you can see the demonstration videos, is that the attack at the end is a denial of service. 
 
-Without using the rule, the victim can be happily searching in google when in some occasions will be redirected to our target IP.  
+Without using the rule, the victim can be happily searching in google. When the victim tries to access webpages which have low security or not security at all, the victim will be redirected to our target IP.
