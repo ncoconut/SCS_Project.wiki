@@ -1,7 +1,7 @@
 # Introduction
-It intercepts traffic by performing a man-in-the-middle attack using ARP poisoning and then replies DNS queries with a desired IP. It requires Scapy library for packet crafting.
+The idea behind this attack is to intercept all the traffic between the victim and the gateway and redirect the victim to our desired webpage. The attack consists of a man-in-the-middle using ARP poisoning and filter DNS queries that will be answered with the desired IP. It requires Scapy library for packet crafting.
 
-## Prerequisites 
+## Set up
 The program needs the following information: 
 * Local machine's IP and MAC address. 
 * Victim's IP and MAC address.
