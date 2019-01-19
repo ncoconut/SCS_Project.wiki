@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 It intercepts traffic by performing a man-in-the-middle attack using ARP poisoning and then replies DNS queries with a desired IP. It requires Scapy library for packet crafting.
 
 ## Prerequisites 
