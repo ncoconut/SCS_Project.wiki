@@ -29,4 +29,4 @@ The option `-sn` tells Nmap not to do a port scan after host discovery, and only
 **Enable IP forwarding**
 If enabled incoming packets will be forwarded according to the routing table, otherwise our local machine would block the connection of the victim. This is necessary because we want to intercept any DNS query without affecting the rest of the connection.
 
-`sudo bash -c 'echo 1 > /proc/sys/net/ipv4/ip_forward'`
+`$ sudo bash -c 'echo 1 > /proc/sys/net/ipv4/ip_forward'`
