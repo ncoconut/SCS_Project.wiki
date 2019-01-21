@@ -5,3 +5,5 @@ It is organized as followed:
 * Information about how to [verify](https://github.com/ncoconut/SCS_Project/wiki/Testing-the-attack) that the attack is working
 * [Videos](https://github.com/ncoconut/SCS_Project/wiki/Videos) showing the attack and defense
 * [References](https://github.com/ncoconut/SCS_Project/wiki/References)
+
+Author: Noelia Fernandez Coleto
